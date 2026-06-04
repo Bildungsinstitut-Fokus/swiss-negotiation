@@ -1,0 +1,245 @@
+.kontakt-hero {
+  background-color: var(--gray-light);
+  padding: var(--spacing-xxl) 0;
+}
+
+.kontakt-hero h1 {
+  text-align: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.kontakt-hero .lead {
+  text-align: center;
+  font-size: var(--font-size-large);
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.kontakt-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xxl);
+  align-items: start;
+}
+
+.kontakt-info h2 {
+  margin-bottom: var(--spacing-lg);
+  color: var(--primary-dark);
+}
+
+.kontakt-info p {
+  line-height: 1.8;
+  margin-bottom: var(--spacing-xl);
+}
+
+.contact-details {
+  margin: var(--spacing-xl) 0;
+}
+
+.contact-item {
+  margin-bottom: var(--spacing-lg);
+}
+
+.contact-item h3 {
+  color: var(--primary-red);
+  font-size: var(--font-size-large);
+  margin-bottom: var(--spacing-sm);
+}
+
+.contact-item p {
+  margin: 0;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.contact-item a {
+  color: var(--primary-dark);
+  font-weight: 500;
+}
+
+.contact-item a:hover {
+  color: var(--primary-red);
+}
+
+.response-time {
+  padding: var(--spacing-md);
+  background-color: var(--gray-light);
+  border-left: 4px solid var(--primary-red);
+}
+
+.response-time p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.kontakt-form h2 {
+  margin-bottom: var(--spacing-lg);
+  color: var(--primary-dark);
+}
+
+.form-group {
+  margin-bottom: var(--spacing-md);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--spacing-xs);
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: var(--spacing-sm);
+  border: var(--border-width) solid var(--gray-medium);
+  font-family: var(--font-primary);
+  font-size: var(--font-size-base);
+  transition: var(--transition-base);
+  background-color: var(--primary-white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary-red);
+  box-shadow: 0 0 0 2px rgba(220, 0, 24, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-submit {
+  margin-top: var(--spacing-lg);
+}
+
+.form-submit .btn {
+  width: 100%;
+}
+
+.location-section {
+  background-color: var(--gray-light);
+}
+
+.location-section h2 {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.location-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xl);
+  align-items: start;
+}
+
+.location-info h3 {
+  color: var(--primary-dark);
+  margin-bottom: var(--spacing-md);
+}
+
+.location-info h4 {
+  color: var(--primary-red);
+  margin-top: var(--spacing-lg);
+  margin-bottom: var(--spacing-sm);
+}
+
+.location-info p {
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-md);
+}
+
+.location-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.location-info li {
+  position: relative;
+  padding-left: var(--spacing-md);
+  margin-bottom: var(--spacing-xs);
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.location-info li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--primary-red);
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 400px;
+  background-color: var(--gray-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+}
+
+.cta-section {
+  background-color: var(--primary-dark);
+  color: var(--primary-white);
+  padding: var(--spacing-xxl) 0;
+}
+
+.cta-section h2 {
+  color: var(--primary-white);
+  margin-bottom: var(--spacing-md);
+}
+
+.cta-section .cta-text {
+  font-size: var(--font-size-large);
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: var(--spacing-xl);
+}
+
+.cta-section .cta-buttons {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-section .btn-outline {
+  border-color: var(--primary-white);
+  color: var(--primary-white);
+}
+
+.cta-section .btn-outline:hover {
+  background-color: var(--primary-white);
+  color: var(--primary-dark);
+}
+
+@media (max-width: 768px) {
+  .kontakt-content {
+    grid-template-columns: 1fr;
+  }
+
+  .location-content {
+    grid-template-columns: 1fr;
+  }
+
+  .map-placeholder {
+    height: 300px;
+  }
+
+  .cta-section .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cta-section .btn,
+  .cta-section .btn-outline {
+    width: 100%;
+    max-width: 300px;
+  }
+}

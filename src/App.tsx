@@ -1,25 +1,32 @@
 import React from 'react';
-import logo from './logo.svg';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Header from './components/Header/Header';
+import Footer from './components/Footer/Footer';
+import Home from './pages/Home/Home';
+import Seminare from './pages/Seminare/Seminare';
+import Verhandlungsmodell from './pages/Verhandlungsmodell/Verhandlungsmodell';
+import UeberUns from './pages/UeberUns/UeberUns';
+import Kontakt from './pages/Kontakt/Kontakt';
+import './styles/global.css';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <div className="App">
+        <Header />
+        <main className="main-content">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/seminare" element={<Seminare />} />
+            <Route path="/verhandlungsmodell" element={<Verhandlungsmodell />} />
+            <Route path="/ueber-uns" element={<UeberUns />} />
+            <Route path="/kontakt" element={<Kontakt />} />
+          </Routes>
+        </main>
+        <Footer />
+      </div>
+    </Router>
   );
 }
 
