@@ -60,11 +60,11 @@ const Verhandlungsmodell: React.FC = () => {
         <div className="container">
           <div className="author-content">
             <span className="section-label">Der Entwickler des Modells</span>
-            <h2>Prof. Dr. Michael Bullinger</h2>
+            <h2>Michael Bullinger</h2>
             <div className="author-grid">
               <div className="author-image">
                 <div className="image-placeholder">
-                  <span>Prof. Dr. Michael Bullinger</span>
+                  <span>Michael Bullinger</span>
                 </div>
               </div>
               <div className="author-text">
@@ -73,7 +73,7 @@ const Verhandlungsmodell: React.FC = () => {
                   Brücken, die es zu bauen gilt."
                 </p>
                 <p>
-                  <strong>Professor Dr. Michael Bullinger</strong>, renommierter Verhandlungsexperte und
+                  <strong>Michael Bullinger</strong>, renommierter Verhandlungsexperte und
                   Gründer des Bullinger Instituts für Verhandlungsprozesse in Zürich, hat mit dem
                   Zürcher Verhandlungsmodell® einen Paradigmenwechsel in der Verhandlungsführung eingeleitet.
                 </p>
@@ -107,7 +107,7 @@ const Verhandlungsmodell: React.FC = () => {
                   </div>
                 </div>
                 <p className="author-quote">
-                  Das Zürcher Verhandlungsmodell® ist das Lebenswerk von Professor Bullinger –
+                  Das Zürcher Verhandlungsmodell® ist das Lebenswerk von Michael Bullinger –
                   ein Geschenk an alle, die Verhandlungen als Chance zur gemeinsamen
                   Wertschöpfung begreifen wollen.
                 </p>

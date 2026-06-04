@@ -40,7 +40,7 @@ const UeberUns: React.FC = () => {
                   internationale Handelsvereinbarungen bis hin zu komplexen Konfliktmediationen.
                 </p>
                 <p>
-                  Die Begegnung mit Professor Bullinger und dem Zürcher Verhandlungsmodell® vor
+                  Die Begegnung mit Michael Bullinger und dem Zürcher Verhandlungsmodell® vor
                   fünf Jahren war ein Wendepunkt: "Das Modell hat meine eigene Praxis revolutioniert
                   und mir gezeigt, wie systematisch und nachhaltig Verhandlungserfolge erreicht
                   werden können", so Dr. Müller. Diese Begeisterung führte zur Gründung des

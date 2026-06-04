@@ -42,7 +42,7 @@ const Impressum: React.FC = () => {
             </p>
             <p>
               <strong>Wissenschaftliche Leitung:</strong><br />
-              Prof. Dr. Michael Bullinger<br />
+              Michael Bullinger<br />
               Gründer und wissenschaftlicher Beirat
             </p>
           </div>
