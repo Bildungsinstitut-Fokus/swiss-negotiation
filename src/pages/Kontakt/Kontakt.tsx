@@ -76,7 +76,7 @@ const Kontakt: React.FC = () => {
                 <div className="contact-item">
                   <h3>E-Mail</h3>
                   <p>
-                    <a href="mailto:info@swiss-negotiation.ch">info@swiss-negotiation.ch</a>
+                    <a href="mailto:info@negotiation-institute.ch">info@negotiation-institute.ch</a>
                   </p>
                 </div>
 

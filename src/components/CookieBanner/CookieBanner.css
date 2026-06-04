@@ -1,0 +1,117 @@
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--primary-white);
+  border-top: 1px solid var(--gray-medium);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  animation: slideUp 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.cookie-content {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-xl);
+}
+
+.cookie-text {
+  flex: 1;
+}
+
+.cookie-text h3 {
+  font-size: var(--font-size-large);
+  font-weight: var(--font-weight-medium);
+  color: var(--primary-dark);
+  margin-bottom: var(--spacing-xs);
+}
+
+.cookie-text p {
+  font-size: var(--font-size-base);
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.cookie-text a {
+  color: var(--primary-red);
+  text-decoration: underline;
+}
+
+.cookie-text a:hover {
+  color: var(--primary-red-hover);
+}
+
+.cookie-buttons {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-shrink: 0;
+}
+
+.cookie-btn {
+  padding: 12px 24px;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  border: none;
+  cursor: pointer;
+  transition: var(--transition-base);
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cookie-reject {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 2px solid var(--gray-medium);
+}
+
+.cookie-reject:hover {
+  background: var(--gray-light);
+  border-color: var(--gray-dark);
+}
+
+.cookie-accept {
+  background: var(--primary-red);
+  color: var(--primary-white);
+  border: 2px solid var(--primary-red);
+}
+
+.cookie-accept:hover {
+  background: var(--primary-red-hover);
+  border-color: var(--primary-red-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 768px) {
+  .cookie-content {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--spacing-lg);
+  }
+
+  .cookie-buttons {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .cookie-btn {
+    flex: 1;
+    max-width: 200px;
+  }
+}

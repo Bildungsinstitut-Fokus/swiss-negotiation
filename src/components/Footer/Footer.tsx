@@ -34,7 +34,7 @@ const Footer: React.FC = () => {
             </p>
             <p className="footer-text">
               Tel: +41 44 123 45 67<br />
-              E-Mail: info@swiss-negotiation.ch
+              E-Mail: info@negotiation-institute.ch
             </p>
           </div>
 

@@ -4,19 +4,41 @@ import './Verhandlungsmodell.css';
 const Verhandlungsmodell: React.FC = () => {
   return (
     <div className="verhandlungsmodell">
-      <section className="section model-hero">
+      <section className="model-hero">
+        <div className="hero-pattern"></div>
         <div className="container">
-          <h1>Das Zürcher Verhandlungsmodell®</h1>
-          <p className="lead">
-            Die Kunst, Mehrwert zu schaffen statt Positionen zu verteidigen
-          </p>
+          <div className="model-hero-content">
+            <span className="hero-label">Wissenschaftlich fundiert · Praxiserprobt</span>
+            <h1>Das Zürcher Verhandlungsmodell®</h1>
+            <p className="lead">
+              Die Kunst, Mehrwert zu schaffen statt Positionen zu verteidigen
+            </p>
+            <div className="hero-features">
+              <div className="hero-feature">
+                <span className="feature-icon">✓</span>
+                <span>4 Prozessebenen</span>
+              </div>
+              <div className="hero-feature">
+                <span className="feature-icon">✓</span>
+                <span>7 Grundwerte</span>
+              </div>
+              <div className="hero-feature">
+                <span className="feature-icon">✓</span>
+                <span>7 Verhandlungsstufen</span>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section className="section">
+      <section className="section model-intro">
         <div className="container">
-          <div className="model-intro">
-            <h2>"Integrität ist nicht verhandelbar" – Die Philosophie dahinter</h2>
+          <div className="intro-content">
+            <span className="section-label">Die Revolution im Verhandeln</span>
+            <h2>"Integrität ist nicht verhandelbar"</h2>
+            <p className="intro-quote">
+              Ein gutes Geschäft ist nur dann ein gutes Geschäft, wenn beide zufrieden sind.
+            </p>
             <p>
               Das Zürcher Verhandlungsmodell® revolutioniert die Art, wie wir Verhandlungen verstehen.
               Statt als Kampf um begrenzte Ressourcen betrachten wir sie als gemeinsamen
@@ -34,9 +56,74 @@ const Verhandlungsmodell: React.FC = () => {
         </div>
       </section>
 
+      <section className="section model-author">
+        <div className="container">
+          <div className="author-content">
+            <span className="section-label">Der Entwickler des Modells</span>
+            <h2>Prof. Dr. Michael Bullinger</h2>
+            <div className="author-grid">
+              <div className="author-image">
+                <div className="image-placeholder">
+                  <span>Prof. Dr. Michael Bullinger</span>
+                </div>
+              </div>
+              <div className="author-text">
+                <p className="author-lead">
+                  "Verhandlungen sind keine Schlachten, die es zu gewinnen gilt, sondern
+                  Brücken, die es zu bauen gilt."
+                </p>
+                <p>
+                  <strong>Professor Dr. Michael Bullinger</strong>, renommierter Verhandlungsexperte und
+                  Gründer des Bullinger Instituts für Verhandlungsprozesse in Zürich, hat mit dem
+                  Zürcher Verhandlungsmodell® einen Paradigmenwechsel in der Verhandlungsführung eingeleitet.
+                </p>
+                <p>
+                  Nach jahrzehntelanger Forschung und praktischer Erfahrung in internationalen
+                  Verhandlungen entwickelte er ein Modell, das weit über traditionelle Ansätze
+                  hinausgeht. Seine Vision: Eine Welt, in der Verhandlungen nicht auf Kosten
+                  des anderen, sondern zum Nutzen aller geführt werden.
+                </p>
+                <div className="author-achievements">
+                  <div className="achievement">
+                    <span className="achievement-icon">📚</span>
+                    <div>
+                      <h4>Wissenschaftliche Exzellenz</h4>
+                      <p>Über 30 Jahre Forschung und Lehre an führenden Universitäten</p>
+                    </div>
+                  </div>
+                  <div className="achievement">
+                    <span className="achievement-icon">🌍</span>
+                    <div>
+                      <h4>Internationale Praxis</h4>
+                      <p>Beratung von DAX-Konzernen und internationalen Organisationen</p>
+                    </div>
+                  </div>
+                  <div className="achievement">
+                    <span className="achievement-icon">🎓</span>
+                    <div>
+                      <h4>Bildungsrevolution</h4>
+                      <p>Über 10.000 ausgebildete Verhandlungsexperten weltweit</p>
+                    </div>
+                  </div>
+                </div>
+                <p className="author-quote">
+                  Das Zürcher Verhandlungsmodell® ist das Lebenswerk von Professor Bullinger –
+                  ein Geschenk an alle, die Verhandlungen als Chance zur gemeinsamen
+                  Wertschöpfung begreifen wollen.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section model-principles">
         <div className="container">
-          <h2>Die vier Prozessebenen – Der Schlüssel zum Erfolg</h2>
+          <h2>Die vier Prozessebenen</h2>
+          <p className="principles-subtitle">
+            Jede Verhandlung findet gleichzeitig auf vier Ebenen statt. Meisterschaft bedeutet,
+            alle vier bewusst zu gestalten.
+          </p>
           <div className="principles-grid">
             <div className="principle">
               <div className="principle-number">1</div>
@@ -264,14 +351,16 @@ const Verhandlungsmodell: React.FC = () => {
 
       <section className="section model-cta">
         <div className="container text-center">
-          <h2>Werden Sie zum Verhandlungsprofi</h2>
-          <p className="cta-text">
-            Lernen Sie das Zürcher Verhandlungsmodell® in unseren Seminaren kennen und
-            transformieren Sie Ihre Verhandlungskompetenz.
-          </p>
-          <div className="cta-buttons">
-            <a href="/seminare" className="btn">Zu unseren Seminaren</a>
-            <a href="/kontakt" className="btn-outline">Beratung anfragen</a>
+          <div className="model-cta-content">
+            <h2>Werden Sie zum Verhandlungsprofi</h2>
+            <p className="cta-text">
+              Lernen Sie das Zürcher Verhandlungsmodell® in unseren Seminaren kennen und
+              transformieren Sie Ihre Verhandlungskompetenz.
+            </p>
+            <div className="cta-buttons">
+              <a href="/seminare" className="btn">Zu unseren Seminaren</a>
+              <a href="/kontakt" className="btn-outline">Beratung anfragen</a>
+            </div>
           </div>
         </div>
       </section>
